@@ -20,9 +20,10 @@ public abstract class Imovel {
     public int calcularAluguel(int mes){
         if(mes > 10){
             int aluguelDesconto = (int) (mes * (valorAluguel * 0.9));
-            System.out.println("Como o periodo de contratação ultrapassou 10 meses");
+            System.out.println("Como o periodo de contratação ultrapassa os 10 meses");
             System.out.println("Você ganhou um desconto de 10% no valor da mensalidade");
-            System.out.print("O Valor do aluguel ficou R$: ");
+            System.out.println("O Valor da mensalidade do aluguel ficou R$"+ valorAluguel * 0.9);
+            System.out.print("Um total de: R$");
             return aluguelDesconto;
         }
         System.out.print("O Valor do aluguel ficou R$: ");

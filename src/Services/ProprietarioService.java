@@ -45,7 +45,7 @@ public class ProprietarioService {
         } else {
             for (int i = 0; i < proprietarios.size(); i++) {
                 Proprietario p = proprietarios.get(i);
-                System.out.printf("%d - %s (%s)\n", i + 1, p.getNome(), p.getTelefone());
+                System.out.print(i + 1 +" - " + p.getNome() +"\n");
             }
         }
     }
@@ -63,7 +63,4 @@ public class ProprietarioService {
         return proprietarios.get(indice - 1);
     }
 
-    public List<Proprietario> getProprietarios() {
-        return proprietarios;
-    }
 }

@@ -6,12 +6,13 @@ public class Proprietario {
     private String telefone;
     private String cpf;
 
+    //Construtor
     public Proprietario(String nome, String telefone, String cpf) {
         this.nome = nome;
         this.telefone = telefone;
         this.cpf = cpf;
     }
-
+    //Getters e Setters
     public String getNome() {
         return nome;
     }
@@ -36,6 +37,7 @@ public class Proprietario {
         this.cpf = cpf;
     }
 
+    //Metodo to String para exibir proprietario corretamente
     @Override
     public String toString() {
         return "Proprietário {\n" +
